@@ -1,10 +1,8 @@
-* [[CI/CD]]
-
-  * [[Wikiの運用ルール---Rules-of-wiki-operation]]
-  <details> 
-    <summary>ワークフロー</summary>  
-
-    * [流れ](CI-CD-workflow)  
-    * [フォルダ構成](directory-structure) 
-
+* [[AVC]]
+  <details>
+    <summary>Configuration</summary>
+	
+    * [Anchor & Alias](Anchor & Alias)
+    * [Project config](Project config)
+	
   </details>
