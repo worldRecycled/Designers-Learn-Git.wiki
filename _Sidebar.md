@@ -3,6 +3,6 @@
     <summary>Configuration</summary>
 	
     * [Anchor & Alias]
-    * [Project config]
+    * [流れ](CI-CD-workflow)  
 	
   </details>
