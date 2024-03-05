@@ -1,6 +1,6 @@
 * [[AVC]]
   <details>
     <summary>Configuration</summary>
-    * Anchor & Alias
-    * Project config
+    * [Anchor & Alias]
+    * [Project config]
   </details>
